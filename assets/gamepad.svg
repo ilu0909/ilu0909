@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 56" width="254" height="56" role="img" aria-label="Explore Agent Skills">
+<style>svg{color:#583bce} @media(prefers-color-scheme:dark){svg{color:#b3a4ff}} text{font-family:Arial,sans-serif}</style>
+<rect x="1" y="1" width="252" height="54" rx="11" stroke="#8062ff" stroke-width="1.6" fill="none"/>
+<g stroke="currentColor" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 16Q16 15 14 26L12 37Q12 44 18 42L26 35H42L50 42Q56 44 56 37L54 26Q52 15 42 16Q34 18 26 16Z"/>
+<path d="M20 26H29M24.5 21.5V30.5M34 16V12L38 9"/>
+<path d="M229 23L234 28L229 33M221 28H233"/>
+</g>
+<circle cx="42" cy="28" r="2.5" fill="#8062ff"/><circle cx="47" cy="23" r="2.5" fill="#f2b51c"/>
+<g fill="currentColor"><text x="70" y="21" font-size="10" letter-spacing="1.3" font-weight="bold">GAME DESIGN</text>
+<text x="69" y="40" font-size="15" font-weight="bold">Explore Agent Skills</text></g>
+</svg>

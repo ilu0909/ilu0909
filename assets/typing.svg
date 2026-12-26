@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="42" viewBox="0 0 530 42" role="img" aria-label="Game Systems Designer / Building games in Unity / Creating Agent Skills">
+<style>
+text{font:700 23px 'Courier New',monospace;fill:#7058f5}
+@media(prefers-color-scheme:dark){text{fill:#ab99ff}}
+.row{opacity:0;animation:show 13.5s linear infinite}
+.row:nth-of-type(2){animation-delay:4.5s}
+.row:nth-of-type(3){animation-delay:9s}
+@keyframes show{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.row{animation:none}.row:first-of-type{opacity:1}text{clip-path:none}.row>rect{display:none}}
+</style>
+
+<g class="row" transform="translate(118,0)">
+<clipPath id="t0"><rect x="0" y="0" width="294" height="42"><animate attributeName="width" values="0;294;294;0;0" keyTimes="0;0.36;0.83;0.97;1" dur="4.5s" repeatCount="indefinite"/></rect></clipPath>
+<text y="29" clip-path="url(#t0)" textLength="294" lengthAdjust="spacingAndGlyphs">Game Systems Designer</text>
+<rect x="0" y="9" width="2" height="24" fill="#8772ff"><animate attributeName="x" values="0;294;294;0;0" keyTimes="0;0.36;0.83;0.97;1" dur="4.5s" repeatCount="indefinite"/></rect></g>
+<g class="row" transform="translate(104,0)">
+<clipPath id="t1"><rect x="0" y="0" width="322" height="42"><animate attributeName="width" values="0;322;322;0;0" keyTimes="0;0.36;0.83;0.97;1" dur="4.5s" repeatCount="indefinite"/></rect></clipPath>
+<text y="29" clip-path="url(#t1)" textLength="322" lengthAdjust="spacingAndGlyphs">Building games in Unity</text>
+<rect x="0" y="9" width="2" height="24" fill="#8772ff"><animate attributeName="x" values="0;322;322;0;0" keyTimes="0;0.36;0.83;0.97;1" dur="4.5s" repeatCount="indefinite"/></rect></g>
+<g class="row" transform="translate(118,0)">
+<clipPath id="t2"><rect x="0" y="0" width="294" height="42"><animate attributeName="width" values="0;294;294;0;0" keyTimes="0;0.36;0.83;0.97;1" dur="4.5s" repeatCount="indefinite"/></rect></clipPath>
+<text y="29" clip-path="url(#t2)" textLength="294" lengthAdjust="spacingAndGlyphs">Creating Agent Skills</text>
+<rect x="0" y="9" width="2" height="24" fill="#8772ff"><animate attributeName="x" values="0;294;294;0;0" keyTimes="0;0.36;0.83;0.97;1" dur="4.5s" repeatCount="indefinite"/></rect></g>
+</svg>
