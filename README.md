@@ -40,7 +40,7 @@
 
 | 我想做什么 | 可以从这里开始 |
 | --- | --- |
-| 把策划案做成可以点击的界面，检查动画节奏 | [交互原型](https://github.com/ilu0909/skills/tree/main/skills/game-ue-prototype) · [视频与动效](https://github.com/ilu0909/skills/tree/main/skills/video-understanding) |
+| 梳理玩家体验，做可点击原型，检查界面与动效 | [游戏体验设计](https://github.com/ilu0909/skills/tree/main/skills/game-experience-design) · [视频与动效](https://github.com/ilu0909/skills/tree/main/skills/video-understanding) |
 | 找出两个版本的配置差异，核对提交范围 | [跨分支审计](https://github.com/ilu0909/skills/tree/main/skills/config-sync-audit) · [SVN 提交](https://github.com/ilu0909/skills/tree/main/skills/config-sheet-commit) |
 | 把任务拆给 AI，检查交付结果 | [WorkBuddy](https://github.com/ilu0909/skills/tree/main/skills/workbuddy-delegate) · [CodeBuddy](https://github.com/ilu0909/skills/tree/main/skills/codebuddy-delegate) |
 | 排查工具打包后仍在运行旧版本的问题 | [工具发布](https://github.com/ilu0909/skills/tree/main/skills/change-record-tool-release) · [打包诊断](https://github.com/ilu0909/skills/tree/main/skills/pyinstaller-exe-av-blocked) |
