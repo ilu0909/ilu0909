@@ -37,4 +37,7 @@
 
 **Builds** &nbsp; [Tool Release](https://github.com/ilu0909/skills/tree/main/skills/change-record-tool-release) · [Build Diagnostics](https://github.com/ilu0909/skills/tree/main/skills/pyinstaller-exe-av-blocked)
 
-**AI Tools** &nbsp; [WorkBuddy](https://github.com/ilu0909/skills/tree/main/skills/workbuddy-delegate) · [CodeBuddy](https://github.com/ilu0909/skills/tree/main/skills/codebuddy-delegate)
+**Delegation Skills I Built for Codex**
+
+- [workbuddy-delegate](https://github.com/ilu0909/skills/tree/main/skills/workbuddy-delegate) — Assign design and configuration tasks, then verify the results.
+- [codebuddy-delegate](https://github.com/ilu0909/skills/tree/main/skills/codebuddy-delegate) — Assign coding tasks, review diffs, and run tests.
