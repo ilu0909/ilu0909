@@ -31,10 +31,10 @@
 
 ## 🧩 [Agent Skills](https://github.com/ilu0909/skills)
 
-**游戏设计**　[体验设计](https://github.com/ilu0909/skills/tree/main/skills/game-experience-design) · [动效核对](https://github.com/ilu0909/skills/tree/main/skills/video-understanding) · [Unity 验收](https://github.com/ilu0909/skills/tree/main/skills/unity-qa-loop)
+**Design** &nbsp; [Game UX](https://github.com/ilu0909/skills/tree/main/skills/game-experience-design) · [Motion Review](https://github.com/ilu0909/skills/tree/main/skills/video-understanding) · [Unity QA](https://github.com/ilu0909/skills/tree/main/skills/unity-qa-loop)
 
-**配置管理**　[跨分支审计](https://github.com/ilu0909/skills/tree/main/skills/config-sync-audit) · [SVN 提交](https://github.com/ilu0909/skills/tree/main/skills/config-sheet-commit)
+**Config** &nbsp; [Branch Audit](https://github.com/ilu0909/skills/tree/main/skills/config-sync-audit) · [SVN Commit](https://github.com/ilu0909/skills/tree/main/skills/config-sheet-commit)
 
-**工具发布**　[变更记录工具](https://github.com/ilu0909/skills/tree/main/skills/change-record-tool-release) · [打包诊断](https://github.com/ilu0909/skills/tree/main/skills/pyinstaller-exe-av-blocked)
+**Builds** &nbsp; [Tool Release](https://github.com/ilu0909/skills/tree/main/skills/change-record-tool-release) · [Build Diagnostics](https://github.com/ilu0909/skills/tree/main/skills/pyinstaller-exe-av-blocked)
 
-**AI 协作**　[WorkBuddy](https://github.com/ilu0909/skills/tree/main/skills/workbuddy-delegate) · [CodeBuddy](https://github.com/ilu0909/skills/tree/main/skills/codebuddy-delegate)
+**AI Tools** &nbsp; [WorkBuddy](https://github.com/ilu0909/skills/tree/main/skills/workbuddy-delegate) · [CodeBuddy](https://github.com/ilu0909/skills/tree/main/skills/codebuddy-delegate)
