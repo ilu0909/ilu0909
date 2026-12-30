@@ -1,14 +1,24 @@
-<h1 align="center">Hi, I'm ilu0909 👋</h1>
+<h1 align="center">Hi there, I'm ilu0909 👋</h1>
 
 <p align="center">
-  <img src="./assets/typing.svg" width="480" alt="Game Systems Designer · Unity Prototyping · Agent Skills" />
+  <img src="./assets/typing.svg" width="530" alt="Game Systems Designer · Unity Prototyping · Agent Skills" />
 </p>
-
-<p align="center">一个菜鸟游戏策划</p>
 
 <p align="center">
-  <a href="https://github.com/ilu0909/skills"><img src="./assets/gamepad.svg" width="228" alt="查看我的 Agent Skills" /></a>
+  <a href="https://github.com/ilu0909/skills"><img src="./assets/gamepad.svg" width="254" alt="Game Design · Explore Agent Skills" /></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/ilu0909/skills"><img src="https://img.shields.io/badge/Agent-Skills-FFD43B?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Agent Skills" /></a>
+  <a href="https://github.com/ilu0909/skills/stargazers"><img src="https://img.shields.io/github/stars/ilu0909/skills?style=for-the-badge&amp;logo=github&amp;label=Skills%20Stars&amp;color=6C63FF" alt="Skills Stars" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ilu0909&amp;color=6C63FF&amp;style=for-the-badge&amp;label=Profile+Views" alt="Profile Views" />
+</p>
+
+---
+
+## 🎮 About Me
+
+一个菜鸟游戏策划
 
 ## 🎮 当前项目
 
@@ -28,10 +38,3 @@
 **工具发布**　[变更记录工具](https://github.com/ilu0909/skills/tree/main/skills/change-record-tool-release) · [打包诊断](https://github.com/ilu0909/skills/tree/main/skills/pyinstaller-exe-av-blocked)
 
 **AI 协作**　[WorkBuddy](https://github.com/ilu0909/skills/tree/main/skills/workbuddy-delegate) · [CodeBuddy](https://github.com/ilu0909/skills/tree/main/skills/codebuddy-delegate)
-
----
-
-<p align="center">
-  <a href="https://github.com/ilu0909/skills/stargazers"><img src="https://img.shields.io/github/stars/ilu0909/skills?style=flat-square&amp;logo=github&amp;label=Skills%20Stars&amp;color=6C63FF" alt="Skills Stars" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ilu0909&amp;color=6C63FF&amp;style=flat-square&amp;label=Profile+Views" alt="Profile Views" />
-</p>
